@@ -13,7 +13,7 @@ import {
   skills,
   socialLinks,
 } from "@/lib/content";
-import { roleLabel, statusLabel } from "@/lib/format";
+import { publicationStatusText, roleLabel } from "@/lib/format";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -90,7 +90,7 @@ export default function CvPage() {
             <h3>{publication.title}</h3>
             <AuthorList authors={publication.authors} legend={publication.markerLegend} />
             <p className="meta">
-              {publication.venue} {publication.year} · {statusLabel(publication.status)} ·{" "}
+              {publication.venue} {publication.year} · {publicationStatusText(publication)} ·{" "}
               {roleLabel(publication.authorRole)}
               {publication.projectLead ? " · Project Lead" : ""}
             </p>

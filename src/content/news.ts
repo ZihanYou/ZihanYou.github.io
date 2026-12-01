@@ -3,6 +3,13 @@ import type { NewsItem } from "./types";
 
 export const news: NewsItem[] = [
   {
+    id: "mobilewam-aaai",
+    date: "Nov. 30, 2026",
+    sort: "2026-11-30",
+    text: "MobileWAM was accepted to AAAI 2027. I am a co-author. The preprint remains on arXiv, and the code has not been released.",
+    visibility: "public",
+  },
+  {
     id: "li-auto-end",
     date: "Nov. 2026",
     sort: "2026-11",

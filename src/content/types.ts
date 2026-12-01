@@ -40,6 +40,8 @@ export interface Publication {
   year: number;
   venue: string;
   status: PublicationStatus;
+  /** Shown in place of the generic status when the proceedings are not out yet. */
+  statusDetail?: string;
   topics: TopicId[];
   summary: string;
   thumbnail?: Figure;
