@@ -135,6 +135,16 @@ export function validateContent() {
   assert(profile.email === "zihanyou@seu.edu.cn", "email changed");
   assert(profile.name === "Zihan You", "name changed");
   assert(education.graduation.includes("June 2027"), "graduation date changed");
+  const mobileWam = publications.find((item) => item.id === "mobilewam");
+  assert(
+    mobileWam?.venue === "AAAI" &&
+      mobileWam.year === 2027 &&
+      mobileWam.status === "peer-reviewed" &&
+      mobileWam.statusDetail === "Accepted" &&
+      mobileWam.paperUrl === "https://arxiv.org/abs/2608.04657" &&
+      !mobileWam.codeUrl,
+    "MobileWAM should be listed as accepted to AAAI 2027, with the arXiv paper and no code link",
+  );
   assert(navigation.length === 7, "navigation should list the seven public pages");
   assert(
     publicProjects.filter((item) => item.emphasis === "primary").length === 3,

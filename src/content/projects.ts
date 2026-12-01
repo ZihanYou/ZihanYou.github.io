@@ -167,7 +167,7 @@ export const projects: ResearchProject[] = [
     publicationId: "mobilewam",
     title: "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
     roleBadges: ["Co-Author"],
-    statusLabel: "arXiv preprint",
+    statusLabel: "Accepted to AAAI 2027",
     paragraphs: [
       "Post-training adapts a pretrained video model so it can move a mobile robot’s base and arm in one policy.",
       "Each action layer is trained as locomotion, manipulation, and shared experts. Chain-of-Foresight supplies future-latent targets during training and is removed at inference. Mean success on ManiSkill-HAB is 73.0%.",

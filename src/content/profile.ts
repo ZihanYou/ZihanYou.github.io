@@ -38,7 +38,7 @@ export const profile: Profile = {
   email: "zihanyou@seu.edu.cn",
   avatar: "/images/avatar.webp",
   siteUrl: "https://zihanyou.github.io",
-  lastUpdated: "November 2026",
+  lastUpdated: "December 2026",
   cvPdf: "/Zihan_You_Academic_CV.pdf",
 };
 

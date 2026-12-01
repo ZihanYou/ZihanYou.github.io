@@ -24,6 +24,10 @@ export function statusLabel(status: Publication["status"]) {
   return "Private";
 }
 
+export function publicationStatusText(publication: Publication) {
+  return publication.statusDetail ?? statusLabel(publication.status);
+}
+
 export function publicationLinks(publication: Publication): ResourceLink[] {
   const links: ResourceLink[] = [];
   if (publication.paperUrl) links.push({ label: "Paper", href: publication.paperUrl });

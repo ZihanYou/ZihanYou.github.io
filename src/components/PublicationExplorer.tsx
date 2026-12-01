@@ -3,7 +3,7 @@
 import { AuthorList } from "@/components/AuthorList";
 import { ResourceLinks } from "@/components/ResourceLinks";
 import type { Publication, TopicId } from "@/content/types";
-import { publicationLinks, roleLabel, statusLabel, topicLabel } from "@/lib/format";
+import { publicationLinks, publicationStatusText, roleLabel, topicLabel } from "@/lib/format";
 import { useMemo, useState } from "react";
 
 const filters: Array<{ id: string; label: string }> = [
@@ -128,7 +128,7 @@ export function PublicationExplorer({ publications }: { publications: Publicatio
                       <h3>{publication.title}</h3>
                       <AuthorList authors={publication.authors} legend={publication.markerLegend} />
                       <p className="meta">
-                        {publication.venue} {publication.year} · {statusLabel(publication.status)}
+                        {publication.venue} {publication.year} · {publicationStatusText(publication)}
                       </p>
                       <ul className="badges">
                         <li className="badge">{roleLabel(publication.authorRole)}</li>
