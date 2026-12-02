@@ -1,0 +1,87 @@
+export interface InstitutionBadge {
+  short: string;
+  name: string;
+}
+
+/** Participating institutions named in each paper's public author block. */
+export const institutionsByPaper: Record<string, InstitutionBadge[]> = {
+  language2drive: [
+    { short: "AIR", name: "Institute for AI Industry Research (AIR), Tsinghua University" },
+    { short: "SEU", name: "Southeast University" },
+    { short: "Li Auto", name: "Li Auto Inc." },
+    { short: "HKUST(GZ)", name: "HKUST (Guangzhou)" },
+    { short: "SJTU", name: "Shanghai Jiao Tong University" },
+    { short: "Adelaide", name: "University of Adelaide" },
+    { short: "BISTU", name: "Beijing Information Science and Technology University" },
+    { short: "Amazon", name: "Amazon" },
+    { short: "BJTU", name: "Beijing Jiaotong University" },
+    { short: "WHU", name: "Wuhan University" },
+    { short: "HUST", name: "Huazhong University of Science and Technology" },
+    { short: "USTC", name: "University of Science and Technology of China" },
+    { short: "NIO", name: "NIO" },
+    { short: "UT Austin", name: "University of Texas at Austin" },
+    { short: "CAS", name: "Chinese Academy of Sciences" },
+    { short: "HiThink", name: "HiThink Research" },
+    { short: "AMD", name: "AMD" },
+    { short: "HKU", name: "The University of Hong Kong" },
+    { short: "EPFL", name: "EPFL" },
+  ],
+  world4scorer: [
+    { short: "AIR", name: "Institute for AI Industry Research (AIR), Tsinghua University" },
+    { short: "HiThink", name: "HiThink Research" },
+    { short: "HKUST(GZ)", name: "HKUST (Guangzhou)" },
+    { short: "ZJU", name: "Zhejiang University" },
+    { short: "USTC", name: "University of Science and Technology of China" },
+    { short: "UW", name: "University of Washington" },
+    { short: "MBZUAI", name: "Mohamed bin Zayed University of Artificial Intelligence" },
+    { short: "ZJUT", name: "Zhejiang University of Technology" },
+    { short: "SEU", name: "Southeast University" },
+    { short: "Changan", name: "Changan Automobile" },
+  ],
+  mobilewam: [
+    { short: "AIR", name: "Institute for AI Industry Research (AIR), Tsinghua University" },
+    { short: "SJTU", name: "Shanghai Jiao Tong University" },
+    { short: "HKUST(GZ)", name: "HKUST (Guangzhou)" },
+    { short: "AIR Wuxi", name: "AIR Wuxi Innovation Center, Tsinghua University" },
+    { short: "Adelaide", name: "The University of Adelaide" },
+    { short: "WHU", name: "Wuhan University" },
+    { short: "SEU", name: "Southeast University" },
+    { short: "BJTU", name: "Beijing Jiaotong University" },
+    { short: "Fudan", name: "Fudan University" },
+    { short: "Li Auto", name: "Li Auto" },
+    { short: "RUC", name: "Renmin University of China" },
+  ],
+  "samoe-vla": [
+    { short: "AIR", name: "Institute for AI Industry Research (AIR), Tsinghua University" },
+    { short: "SEU", name: "Southeast University" },
+    { short: "Zhili", name: "Zhili College, Tsinghua University" },
+    { short: "HUST", name: "Huazhong University of Science and Technology" },
+    { short: "USTC", name: "University of Science and Technology of China" },
+    { short: "USTB", name: "University of Science and Technology Beijing" },
+  ],
+  "dual-priv": [
+    { short: "SEU", name: "Southeast University" },
+    { short: "PKU", name: "Peking University" },
+    { short: "CASIA", name: "Institute of Automation, Chinese Academy of Sciences" },
+    { short: "ZJU", name: "Zhejiang University" },
+    { short: "NTU", name: "Nanyang Technological University" },
+    { short: "TU Chemnitz", name: "Technische Universität Chemnitz" },
+    { short: "UCLA", name: "University of California, Los Angeles" },
+  ],
+  sparseoccvla: [
+    { short: "HUST", name: "Huazhong University of Science and Technology" },
+    { short: "Xiaomi EV", name: "Xiaomi EV" },
+    { short: "AIR", name: "Institute for AI Industry Research (AIR), Tsinghua University" },
+  ],
+  mambabev: [
+    { short: "SEU", name: "Southeast University" },
+    { short: "Amazon", name: "Amazon Development Center Germany" },
+    { short: "T3CAIC", name: "T3CAIC Technology" },
+  ],
+  "hybrid-vae": [
+    { short: "Amazon", name: "Amazon Development Center Germany" },
+    { short: "SEU", name: "Southeast University" },
+    { short: "Jülich", name: "Forschungszentrum Jülich" },
+    { short: "imec", name: "imec" },
+  ],
+};
