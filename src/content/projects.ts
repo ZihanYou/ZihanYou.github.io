@@ -27,7 +27,7 @@ export const projects: ResearchProject[] = [
       height: 849,
     },
     footnote:
-      "93.2% counts successful one-sided runs, not an overall failure rate. The reported comparison is 64 PCUs. Code and current benchmark assets are public; the versioned dataset and checkpoints are not released yet.",
+      "93.2% counts successful one-sided runs, not an overall failure rate. The reported comparison is 64 PCUs. Code and current benchmark assets are public.",
     emphasis: "primary",
     visibility: "public",
   },
@@ -61,9 +61,9 @@ export const projects: ResearchProject[] = [
     statusLabel: "Ongoing research",
     paragraphs: [
       "The agent receives a product requirement in text and must return a physical object that an independent functional test can pass.",
-      "The design target is 24 blueprints and 48 tasks across circuits, PCBs, mechanical CAD, embedded software, simulation, and integration. No paper, code, or measured results are released.",
+      "The design target is 24 blueprints and 48 tasks across circuits, PCBs, mechanical CAD, embedded software, simulation, and integration.",
     ],
-    highlights: ["24 blueprints", "48 tasks", "6 engineering domains", "Not released"],
+    highlights: ["24 blueprints", "48 tasks", "6 engineering domains"],
     topics: ["agentic-ai", "embodied-ai"],
     workflow: [
       "Human Requirements",
@@ -72,7 +72,6 @@ export const projects: ResearchProject[] = [
       "Fabrication and Integration",
       "Independent Physical Verification",
     ],
-    footnote: "Still being designed. No paper, code, dataset, or results yet.",
     emphasis: "primary",
     visibility: "public",
   },
@@ -95,7 +94,6 @@ export const projects: ResearchProject[] = [
       width: 1600,
       height: 1254,
     },
-    footnote: "The repository has the overview and figures, not a training release.",
     emphasis: "secondary",
     visibility: "public",
   },
@@ -172,7 +170,7 @@ export const projects: ResearchProject[] = [
       "Post-training adapts a pretrained video model so it can move a mobile robot’s base and arm in one policy.",
       "Each action layer is trained as locomotion, manipulation, and shared experts. Chain-of-Foresight supplies future-latent targets during training and is removed at inference. Mean success on ManiSkill-HAB is 73.0%.",
     ],
-    highlights: ["Post-training a video model", "Locomotion and manipulation experts", "73.0% ManiSkill-HAB", "Code not released"],
+    highlights: ["Post-training a video model", "Locomotion and manipulation experts", "73.0% ManiSkill-HAB"],
     topics: ["foundation-models", "embodied-ai"],
     image: {
       src: "/images/teasers/mobilewam.webp",

@@ -6,7 +6,7 @@ export const news: NewsItem[] = [
     id: "mobilewam-aaai",
     date: "Nov. 30, 2026",
     sort: "2026-11-30",
-    text: "MobileWAM was accepted to AAAI 2027. I am a co-author. The preprint remains on arXiv, and the code has not been released.",
+    text: "MobileWAM was accepted to AAAI 2027. I am a co-author.",
     visibility: "public",
   },
   {
@@ -20,7 +20,7 @@ export const news: NewsItem[] = [
     id: "language2drive-release",
     date: "Oct. 2026",
     sort: "2026-10",
-    text: "Released Language2Drive, a benchmark for evaluating whether driving vision-language-action models follow natural-language instructions. The paper, code, project page, and current benchmark assets are public. The official versioned dataset, model, and checkpoint release is still in progress.",
+    text: "Released Language2Drive, a benchmark for evaluating whether driving vision-language-action models follow natural-language instructions. The paper, code, project page, and current benchmark assets are public.",
     visibility: "public",
   },
   {
@@ -34,7 +34,7 @@ export const news: NewsItem[] = [
     id: "mobilewam",
     date: "Aug. 2026",
     sort: "2026-08-06",
-    text: "MobileWAM, on world-action models for mobile manipulation, was released as a preprint. I am a co-author. Code has not been released.",
+    text: "MobileWAM, on world-action models for mobile manipulation, was released as a preprint. I am a co-author.",
     visibility: "public",
   },
   {
