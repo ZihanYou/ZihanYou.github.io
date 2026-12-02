@@ -11,14 +11,6 @@ export const news: NewsItem[] = [
     visibility: "public",
   },
   {
-    id: "li-auto-end",
-    date: "Nov. 2026",
-    sort: "2026-11",
-    mark: "🏁",
-    text: "Completed my research internship with the Foundation Model Team at Li Auto, working on driving foundation models, industrial data curation, and adaptive reasoning.",
-    visibility: "public",
-  },
-  {
     id: "language2drive-release",
     date: "Oct. 2026",
     sort: "2026-10",
