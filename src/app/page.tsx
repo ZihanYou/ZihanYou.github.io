@@ -132,7 +132,12 @@ export default function HomePage() {
             {news.map((item) => (
               <li key={item.id}>
                 <p className="news-date">{item.date}</p>
-                <p>{item.text}</p>
+                <p>
+                  <span className="research-mark news-mark" aria-hidden="true">
+                    {item.mark}
+                  </span>
+                  {item.text}
+                </p>
               </li>
             ))}
           </ul>
