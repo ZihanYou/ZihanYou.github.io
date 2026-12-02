@@ -4,6 +4,7 @@ import type { Publication, ResearchProject } from "@/content/types";
 import { projectLinks } from "@/lib/format";
 import Link from "next/link";
 import { useState } from "react";
+import { ProjectSketch } from "./ResearchMotion";
 import { ResourceLinks } from "./ResourceLinks";
 
 export function ProjectList({
@@ -69,6 +70,7 @@ function ProjectCard({
           <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} />
         ) : null}
       </div>
+      <ProjectSketch id={project.id} />
       <div className="project-body">
         <p className="project-index">{String(index + 1).padStart(2, "0")}</p>
         <h3>

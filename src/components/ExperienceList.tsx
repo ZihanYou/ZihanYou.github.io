@@ -1,10 +1,12 @@
 import type { ExperienceItem } from "@/content/types";
+import { ExperienceSketch } from "./ResearchMotion";
 
 export function ExperienceList({ items }: { items: ExperienceItem[] }) {
   return (
     <ol className="timeline">
       {items.map((item) => (
         <li key={item.id}>
+          <ExperienceSketch id={item.id} />
           <h3>
             {item.role}
             <span className="meta"> — {item.group}</span>
