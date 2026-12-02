@@ -625,7 +625,140 @@ p.section-more {
   margin: 2.4rem 0 0;
   padding-left: 1.15rem;
 }
-.timeline > li:last-child { margin-bottom: 0; }
+.sketch {
+  margin: 0 0 0.75rem;
+  padding: 0.3rem 0.55rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--chip);
+}
+.sketch svg { width: 100%; height: 52px; display: block; overflow: visible; }
+.sketch figcaption {
+  height: 1.15em;
+  margin: 0.1rem 0 0;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.15em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.sk-lane, .sk-box, .sk-ghost, .sk-grid, .sk-arm, .sk-trace, .sk-noise, .sk-miss, .sk-check {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sk-box { fill: color-mix(in srgb, var(--accent) 14%, transparent); }
+.sk-ghost { stroke-dasharray: 4 3; opacity: 0.75; }
+.sk-dot, .sk-token, .sk-chip, .sk-bar, .sk-base { fill: var(--accent); }
+.sk-label, .sk-score {
+  fill: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 9px;
+}
+.sk-go { animation: sk-arrive 3.6s ease-in-out infinite; }
+.sk-stop { animation: sk-halt 3.6s ease-in-out infinite; }
+.sk-miss { animation: sk-pop 3.6s ease-in-out infinite; }
+.sk-token { animation: sk-lift 4.2s ease-in-out infinite; }
+.sk-object { animation: sk-form 3.6s ease-in-out infinite; }
+.sk-check { stroke-dasharray: 42; animation: sk-draw 3.6s ease-in-out infinite; }
+.sk-e1 { animation: sk-m1 3.4s ease-in-out infinite; }
+.sk-e2 { animation: sk-m2 3.4s ease-in-out infinite; }
+.sk-e3 { animation: sk-m3 3.4s ease-in-out infinite; }
+.sk-b1, .sk-b2, .sk-b3 { animation: sk-pulse 3.6s ease-in-out infinite; }
+.sk-b2 { animation-delay: 1.2s; }
+.sk-b3 { animation-delay: 2.4s; }
+.sk-drop { animation: sk-prune 3.4s ease-in-out infinite; }
+.sk-noise { animation: sk-shake 3.4s ease-in-out infinite; }
+.sk-s1, .sk-s2 { animation: sk-pop 3.4s ease-in-out infinite; }
+.sk-s2 { animation-delay: 0.3s; }
+.sketch-mobilewam .sk-base,
+.sketch-mobilewam .sk-arm,
+.sketch-mobilewam .sk-dot,
+.sketch-mobilewam .sk-grip { animation: sk-slide 3.4s ease-in-out infinite; }
+.sketch-mobilewam .sk-arm,
+.sketch-mobilewam .sk-grip { transform-origin: 93px 34px; animation-name: sk-reach; }
+.sk-flow { animation: sk-feed 2.8s ease-in-out infinite; }
+.sk-flow:nth-of-type(2) { animation-delay: 0.2s; }
+.sk-flow:nth-of-type(3) { animation-delay: 0.4s; }
+.sk-drive { stroke-dasharray: 80; animation: sk-draw 2.8s ease-in-out infinite; }
+.sk-node { animation: sk-pulse 3.2s ease-in-out infinite; }
+.sk-node:nth-of-type(2) { animation-delay: 0.4s; }
+.sk-node:nth-of-type(3) { animation-delay: 0.8s; }
+.sk-scan { animation: sk-sweep 3s ease-in-out infinite; }
+.sk-trace { stroke-dasharray: 48; animation: sk-draw 3s ease-in-out infinite; }
+@keyframes sk-arrive {
+  0%, 12% { transform: translateX(-200px); }
+  68%, 100% { transform: translateX(0); }
+}
+@keyframes sk-halt {
+  0%, 12% { transform: translateX(-110px); opacity: 1; }
+  42% { transform: translateX(0); opacity: 1; }
+  68%, 100% { transform: translateX(0); opacity: 0.3; }
+}
+@keyframes sk-lift {
+  0%, 14% { transform: translateX(-158px); }
+  42%, 64% { transform: translateX(0); }
+  90%, 100% { transform: translateX(-158px); }
+}
+@keyframes sk-form {
+  0%, 18% { opacity: 0.15; transform: translateX(-16px); }
+  46%, 100% { opacity: 1; transform: none; }
+}
+@keyframes sk-draw {
+  0%, 40% { stroke-dashoffset: 48; }
+  72%, 100% { stroke-dashoffset: 0; }
+}
+@keyframes sk-m1 {
+  0%, 14% { transform: none; opacity: 1; }
+  62%, 100% { transform: translate(104px, 14px); opacity: 0; }
+}
+@keyframes sk-m2 {
+  0%, 14% { transform: none; opacity: 1; }
+  62%, 100% { transform: translate(104px, 0); opacity: 0; }
+}
+@keyframes sk-m3 {
+  0%, 14% { transform: none; opacity: 1; }
+  62%, 100% { transform: translate(104px, -14px); opacity: 0; }
+}
+@keyframes sk-pulse {
+  0%, 18% { opacity: 0.28; }
+  36%, 58% { opacity: 1; }
+  82%, 100% { opacity: 0.28; }
+}
+@keyframes sk-prune {
+  0%, 28% { opacity: 1; }
+  58%, 100% { opacity: 0.15; }
+}
+@keyframes sk-shake {
+  0%, 48% { opacity: 0; }
+  66%, 100% { opacity: 1; }
+}
+@keyframes sk-pop {
+  0%, 42% { opacity: 0; }
+  62%, 100% { opacity: 1; }
+}
+@keyframes sk-slide {
+  0%, 16% { transform: translateX(0); }
+  64%, 100% { transform: translateX(64px); }
+}
+@keyframes sk-reach {
+  0%, 16% { transform: translateX(0) rotate(0deg); }
+  64%, 100% { transform: translateX(64px) rotate(-16deg); }
+}
+@keyframes sk-feed {
+  0%, 100% { opacity: 0.25; }
+  40%, 70% { opacity: 1; }
+}
+@keyframes sk-sweep {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(42px); }
+}
 .reveal-block {
   transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -754,7 +887,8 @@ p.section-more {
   .reveal-children.is-in .direction-card,
   .reveal-children.is-in .project,
   .reveal-children.is-in .paper-tile,
-  .reveal-children.is-in .news-list > li { animation: none; }
+  .reveal-children.is-in .news-list > li,
+  .sketch * { animation: none; }
   .reveal-block, .section-link span { transition: none; }
   .reveal-block.is-wait,
   .reveal-children.is-wait .direction-card,
