@@ -287,19 +287,27 @@ main { padding: 1.5rem 0 4rem; }
 .vision-line {
   display: block;
   max-width: 100%;
-  animation: vision-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: vision-rise 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
-.vision-line:nth-child(1) { animation-delay: 0.04s; }
-.vision-line:nth-child(2) { animation-delay: 0.14s; }
-.vision-line:nth-child(3) { animation-delay: 0.24s; }
+.vision-line:nth-child(1) { animation-delay: 0.08s; }
+.vision-line:nth-child(2) { animation-delay: 0.42s; }
+.vision-line:nth-child(3) { animation-delay: 0.76s; }
 @keyframes vision-rise {
-  from { opacity: 0; transform: translateY(0.22em); }
+  from { opacity: 0; transform: translateY(0.7em); }
   to { opacity: 1; transform: none; }
 }
 .shell > h1 + .vision {
   margin-top: 0.85rem;
   max-width: 16em;
   font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+}
+.research-mark {
+  display: inline-block;
+  margin: 0 0.2em;
+  font-style: normal;
+  font-size: 1.05em;
+  line-height: 1;
+  transform: translateY(0.06em);
 }
 .lede {
   max-width: 66ch;

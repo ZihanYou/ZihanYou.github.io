@@ -6,6 +6,12 @@ import { ProjectList } from "@/components/ProjectList";
 import { awards, directions, education, experience, news, profile, projects, publications, socialLinks } from "@/lib/content";
 import Link from "next/link";
 
+const directionMarks: Record<string, { after: string; mark: string }> = {
+  "Multimodal Foundation Models.": { after: "large language models.", mark: "🧠" },
+  "Agentic AI and Evaluation.": { after: "through experience.", mark: "🤖" },
+  "Embodied Intelligence.": { after: "decision-making.", mark: "🚗" },
+};
+
 export default function HomePage() {
   return (
     <div className="shell home-grid">
@@ -45,11 +51,27 @@ export default function HomePage() {
             <p key={paragraph}>{paragraph}</p>
           ))}
           <p>My research spans three interconnected directions:</p>
-          {profile.aboutDirections.map((direction) => (
-            <p key={direction.title}>
-              <strong>{direction.title}</strong> {direction.text}
-            </p>
-          ))}
+          {profile.aboutDirections.map((direction) => {
+            const spot = directionMarks[direction.title];
+            const cut = spot ? direction.text.indexOf(spot.after) : -1;
+            const shown =
+              spot && cut >= 0 ? (
+                <>
+                  {direction.text.slice(0, cut + spot.after.length)}{" "}
+                  <span className="research-mark" aria-hidden="true">
+                    {spot.mark}
+                  </span>{" "}
+                  {direction.text.slice(cut + spot.after.length).replace(/^ /, "")}
+                </>
+              ) : (
+                direction.text
+              );
+            return (
+              <p key={direction.title}>
+                <strong>{direction.title}</strong> {shown}
+              </p>
+            );
+          })}
           {profile.aboutClose.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
