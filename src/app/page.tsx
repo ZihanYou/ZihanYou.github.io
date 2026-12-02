@@ -1,5 +1,7 @@
 import { AwardsList } from "@/components/AwardsList";
+import { InstitutionBadges } from "@/components/InstitutionBadges";
 import { Reveal } from "@/components/Reveal";
+import { institutionsByPaper } from "@/content/institutions";
 import { VisionStatement } from "@/components/VisionStatement";
 import { ExperienceList } from "@/components/ExperienceList";
 import { ProfileLinks } from "@/components/ProfileLinks";
@@ -112,13 +114,16 @@ export default function HomePage() {
             {publications.map((paper) => (
               <article key={paper.id} className="paper-tile">
                 {paper.thumbnail ? (
-                  <img
-                    className="figure"
-                    src={paper.thumbnail.src}
-                    alt={paper.thumbnail.alt}
-                    width={paper.thumbnail.width}
-                    height={paper.thumbnail.height}
-                  />
+                  <div className="paper-figure">
+                    <img
+                      className="figure"
+                      src={paper.thumbnail.src}
+                      alt={paper.thumbnail.alt}
+                      width={paper.thumbnail.width}
+                      height={paper.thumbnail.height}
+                    />
+                    <InstitutionBadges items={institutionsByPaper[paper.id]} />
+                  </div>
                 ) : null}
                 <div>
                   <p className="meta">

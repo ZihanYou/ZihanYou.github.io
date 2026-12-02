@@ -1,7 +1,9 @@
 "use client";
 
 import { AuthorList } from "@/components/AuthorList";
+import { InstitutionBadges } from "@/components/InstitutionBadges";
 import { ResourceLinks } from "@/components/ResourceLinks";
+import { institutionsByPaper } from "@/content/institutions";
 import type { Publication, TopicId } from "@/content/types";
 import { publicationLinks, publicationStatusText, roleLabel, topicLabel } from "@/lib/format";
 import { useMemo, useState } from "react";
@@ -116,13 +118,16 @@ export function PublicationExplorer({ publications }: { publications: Publicatio
                 <article key={publication.id} className="pub-card" id={publication.id}>
                   <div className="pub-layout">
                     {publication.thumbnail ? (
-                      <img
-                        className="figure"
-                        src={publication.thumbnail.src}
-                        alt={publication.thumbnail.alt}
-                        width={publication.thumbnail.width}
-                        height={publication.thumbnail.height}
-                      />
+                      <div className="paper-figure">
+                        <img
+                          className="figure"
+                          src={publication.thumbnail.src}
+                          alt={publication.thumbnail.alt}
+                          width={publication.thumbnail.width}
+                          height={publication.thumbnail.height}
+                        />
+                        <InstitutionBadges items={institutionsByPaper[publication.id]} />
+                      </div>
                     ) : null}
                     <div>
                       <h3>{publication.title}</h3>

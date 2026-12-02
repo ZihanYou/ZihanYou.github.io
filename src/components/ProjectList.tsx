@@ -4,6 +4,8 @@ import type { Publication, ResearchProject } from "@/content/types";
 import { projectLinks } from "@/lib/format";
 import Link from "next/link";
 import { useState } from "react";
+import { InstitutionBadges } from "@/components/InstitutionBadges";
+import { institutionsByPaper } from "@/content/institutions";
 import { ProjectSketch } from "./ResearchMotion";
 import { ResourceLinks } from "./ResourceLinks";
 
@@ -69,6 +71,9 @@ function ProjectCard({
         {project.image ? (
           <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} />
         ) : null}
+        <InstitutionBadges
+          items={project.publicationId ? institutionsByPaper[project.publicationId] : undefined}
+        />
       </div>
       <ProjectSketch id={project.id} />
       <div className="project-body">
