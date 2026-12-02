@@ -1,4 +1,5 @@
 import { AwardsList } from "@/components/AwardsList";
+import { VisionStatement } from "@/components/VisionStatement";
 import { ExperienceList } from "@/components/ExperienceList";
 import { ProfileLinks } from "@/components/ProfileLinks";
 import { ProjectList } from "@/components/ProjectList";
@@ -34,7 +35,7 @@ export default function HomePage() {
       </aside>
       <div className="home-main">
         <header className="hero">
-          <p className="vision">{profile.vision}</p>
+          <VisionStatement text={profile.vision} />
           <p className="lede">{profile.hero}</p>
         </header>
 
@@ -119,7 +120,7 @@ export default function HomePage() {
           <h2>Research and Industry Experience</h2>
           <ExperienceList items={experience} />
           <p>
-            <Link href="/experience/">Experience and skills</Link>
+            <Link className="section-link" href="/experience/">Experience and skills</Link>
           </p>
         </section>
 

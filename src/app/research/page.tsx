@@ -1,4 +1,5 @@
 import { ProjectList } from "@/components/ProjectList";
+import { VisionStatement } from "@/components/VisionStatement";
 import { directions, profile, projects, publications } from "@/lib/content";
 import type { Metadata } from "next";
 
@@ -14,7 +15,7 @@ export default function ResearchPage() {
   return (
     <div className="shell">
       <h1>Research</h1>
-      <p className="vision">{profile.vision}</p>
+      <VisionStatement text={profile.vision} />
       <p className="lede">{profile.hero}</p>
       {directions.map((direction) => (
         <section key={direction.id} className="section" id={direction.id}>
