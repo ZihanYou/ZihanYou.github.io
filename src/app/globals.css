@@ -624,6 +624,7 @@ button.text-button { font: inherit; cursor: pointer; }
 .news-list > li:first-child { border-top: 0; padding-top: 0.15rem; }
 .news-list > li:hover { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
 .news-date { margin-bottom: 0.15rem; color: var(--accent); font-weight: 600; font-size: 0.82rem; letter-spacing: 0.04em; }
+.news-list .news-mark { margin-left: 0; }
 .timeline { display: grid; gap: 0.75rem; }
 .award-list { display: grid; gap: 0.7rem; }
 .group-label { margin: 1.4rem 0 0.7rem; font-size: 1.15rem; }
@@ -673,6 +674,7 @@ button.text-button { font: inherit; cursor: pointer; }
     align-items: baseline;
   }
   .news-date { margin: 0; }
+  .news-list .news-mark { margin-left: 0; }
   .pub-layout { grid-template-columns: 220px minmax(0, 1fr); align-items: start; }
   .project-primary { display: grid; grid-template-columns: minmax(220px, 0.82fr) minmax(0, 1.18fr); gap: 1rem; align-items: start; }
   .workflow { flex-direction: row; flex-wrap: wrap; }

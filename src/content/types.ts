@@ -107,6 +107,8 @@ export interface NewsItem {
   date: string;
   /** ISO-like key used only to keep the list in reverse chronological order. */
   sort: string;
+  /** Shown beside the sentence. Decorative only. */
+  mark: string;
   text: string;
   visibility: Visibility;
 }
