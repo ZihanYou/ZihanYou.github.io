@@ -1,4 +1,5 @@
 import { AwardsList } from "@/components/AwardsList";
+import { Reveal } from "@/components/Reveal";
 import { VisionStatement } from "@/components/VisionStatement";
 import { ExperienceList } from "@/components/ExperienceList";
 import { ProfileLinks } from "@/components/ProfileLinks";
@@ -45,6 +46,7 @@ export default function HomePage() {
           <p className="lede">{profile.hero}</p>
         </header>
 
+        <Reveal>
         <section className="section" id="about">
           <h2>About Me</h2>
           {profile.aboutLead.map((paragraph) => (
@@ -76,7 +78,9 @@ export default function HomePage() {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </section>
+        </Reveal>
 
+        <Reveal variant="children">
         <section className="section" id="interests">
           <h2>Research Interests</h2>
           <div className="direction-grid">
@@ -88,12 +92,16 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+        </Reveal>
 
+        <Reveal variant="children">
         <section className="section" id="selected">
           <h2>Selected Research</h2>
           <ProjectList projects={projects} publications={publications} variant="home" />
         </section>
+        </Reveal>
 
+        <Reveal variant="children">
         <section className="section" id="papers">
           <h2>Publications</h2>
           <p>
@@ -125,7 +133,9 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+        </Reveal>
 
+        <Reveal variant="children">
         <section className="section" id="news">
           <h2>News</h2>
           <ul className="news-list">
@@ -142,15 +152,22 @@ export default function HomePage() {
             ))}
           </ul>
         </section>
+        </Reveal>
 
+        <Reveal>
         <section className="section" id="experience">
           <h2>Research and Industry Experience</h2>
           <ExperienceList items={experience} />
-          <p>
-            <Link className="section-link" href="/experience/">Experience and skills</Link>
+          <p className="section-more">
+            <Link className="section-link" href="/experience/">
+              Experience and skills
+              <span aria-hidden="true">→</span>
+            </Link>
           </p>
         </section>
+        </Reveal>
 
+        <Reveal>
         <section className="section" id="education">
           <h2>Education</h2>
           <article className="card">
@@ -162,12 +179,16 @@ export default function HomePage() {
             <p className="meta">{education.graduation}</p>
           </article>
         </section>
+        </Reveal>
 
+        <Reveal>
         <section className="section" id="awards">
           <h2>Honors and Awards</h2>
           <AwardsList awards={awards} />
         </section>
+        </Reveal>
 
+        <Reveal>
         <section className="section" id="contact">
           <h2>Contact</h2>
           <p>
@@ -186,6 +207,7 @@ export default function HomePage() {
             ))}
           </ul>
         </section>
+        </Reveal>
       </div>
     </div>
   );
