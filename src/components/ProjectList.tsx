@@ -67,9 +67,7 @@ function ProjectCard({
       <div className="project-figure-frame">
         {project.image ? (
           <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} />
-        ) : (
-          <p className="meta">No figure released</p>
-        )}
+        ) : null}
       </div>
       <div className="project-body">
         <p className="project-index">{String(index + 1).padStart(2, "0")}</p>
@@ -86,8 +84,8 @@ function ProjectCard({
         </ul>
         <p className="meta">{project.statusLabel}</p>
         <p className="project-lead">{lead}</p>
-        {open ? (
-          <div className="project-detail">
+        <div className="project-detail" inert={!open} aria-hidden={open ? undefined : true}>
+          <div className="project-detail-inner">
             {detail ? <p>{detail}</p> : null}
             {project.highlights.length > 0 ? (
               <ul className="tags project-facts">
@@ -108,7 +106,7 @@ function ProjectCard({
             ) : null}
             {project.footnote ? <p className="footnote">{project.footnote}</p> : null}
           </div>
-        ) : null}
+        </div>
         <div className="project-actions">
           <ResourceLinks links={links} />
           <button type="button" className="text-button" aria-expanded={open} onClick={() => setOpen((value) => !value)}>
@@ -126,7 +124,7 @@ function ProjectCard({
           >
             Copy link
           </button>
-          {notice ? <span className="meta">{notice}</span> : null}
+          {notice ? <span className="copy-notice">{notice}</span> : null}
         </div>
       </div>
     </article>

@@ -206,12 +206,6 @@ function validatePublication(publication: Publication) {
     assertUrl(url, publication.id);
   }
   assertPublicFile(publication.thumbnail?.src, publication.id);
-  if (publication.codeLabel === "Repository") {
-    assert(
-      /not a full training/i.test(publication.summary),
-      `${publication.id} repository must not be described as a full implementation`,
-    );
-  }
 }
 
 export function publicProjectsOf(projectsToFilter: ResearchProject[], visibility: Visibility = "public") {

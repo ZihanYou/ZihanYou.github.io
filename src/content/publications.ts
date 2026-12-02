@@ -288,7 +288,7 @@ export const publications: Publication[] = [
     statusDetail: "Accepted",
     topics: ["foundation-models", "embodied-ai"],
     summary:
-      "Post-training adapts a pretrained video model to move a mobile robot’s base and arm together. Accepted to AAAI 2027. Mean success on ManiSkill-HAB is 73.0%. Code is not released.",
+      "Post-training adapts a pretrained video model to move a mobile robot’s base and arm together. Accepted to AAAI 2027. Mean success on ManiSkill-HAB is 73.0%.",
     thumbnail: {
       src: "/images/teasers/mobilewam.webp",
       alt: "MobileWAM overview of real-robot tasks, the mixture-of-transformers model, Chain-of-Foresight, and reported benchmark results.",
@@ -301,7 +301,7 @@ export const publications: Publication[] = [
   author={Fan, Zehua and He, Junjie and Song, Wenxuan and Wang, Xi and Lyu, Wenqi and Zhao, Linge and Li, Fuhao and You, Zihan and Yang, Yifei and Xu, Kaiming and Jiang, Qi and Jiang, Yue and Li, Haoang and Chi, Cheng and Gao, Feng and Li, Bailin and Wang, Yan},
   booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
   year={2027},
-  note={Accepted to AAAI 2027. Proceedings details are not yet available. Preprint: arXiv:2608.04657},
+  note={Accepted to AAAI 2027},
   url={https://arxiv.org/abs/2608.04657}
 }`,
     featured: false,
@@ -327,7 +327,7 @@ export const publications: Publication[] = [
     status: "preprint",
     topics: ["foundation-models", "embodied-ai"],
     summary:
-      "Post-training selects driving experts from the bird’s-eye-view scene and merges them into one action, instead of letting each token pick an expert. The repository is not a full training implementation.",
+      "Post-training selects driving experts from the bird’s-eye-view scene and merges them into one action, instead of letting each token pick an expert.",
     thumbnail: {
       src: "/images/teasers/samoe-vla.webp",
       alt: "Framework figure from the SAMoE-VLA paper.",
