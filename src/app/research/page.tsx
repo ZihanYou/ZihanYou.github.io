@@ -14,8 +14,8 @@ export default function ResearchPage() {
   return (
     <div className="shell">
       <h1>Research</h1>
-      <p className="lede">{profile.vision}</p>
-      <p>{profile.hero}</p>
+      <p className="vision">{profile.vision}</p>
+      <p className="lede">{profile.hero}</p>
       {directions.map((direction) => (
         <section key={direction.id} className="section" id={direction.id}>
           <h2>{direction.title}</h2>
