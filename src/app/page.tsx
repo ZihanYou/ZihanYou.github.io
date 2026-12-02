@@ -32,9 +32,11 @@ export default function HomePage() {
         <p className="tagline">{profile.tagline}</p>
         <ProfileLinks links={socialLinks} email={profile.email} />
       </aside>
-      <div>
-        <p className="lede">{profile.hero}</p>
-        <p className="vision">{profile.vision}</p>
+      <div className="home-main">
+        <header className="hero">
+          <p className="vision">{profile.vision}</p>
+          <p className="lede">{profile.hero}</p>
+        </header>
 
         <section className="section" id="about">
           <h2>About Me</h2>
@@ -56,12 +58,10 @@ export default function HomePage() {
           <h2>Research Interests</h2>
           <div className="direction-grid">
             {directions.map((direction) => (
-              <article key={direction.id} className="card">
-                <h3>
-                  <Link href={`/research/#${direction.id}`}>{direction.title}</Link>
-                </h3>
+              <Link key={direction.id} href={`/research/#${direction.id}`} className="card direction-card">
+                <h3>{direction.title}</h3>
                 <p>{direction.card}</p>
-              </article>
+              </Link>
             ))}
           </div>
         </section>
