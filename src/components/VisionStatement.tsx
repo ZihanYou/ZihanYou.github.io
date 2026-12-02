@@ -12,7 +12,7 @@ export function VisionStatement({ text }: { text: string }) {
   return (
     <p className="vision">
       {lines.map((line, index) => (
-        <span key={line} className={index === 1 ? "vision-line vision-line-act" : "vision-line"}>
+        <span key={line} className="vision-line">
           {line}
           {index < lines.length - 1 ? " " : ""}
         </span>
