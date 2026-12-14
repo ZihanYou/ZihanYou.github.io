@@ -38,6 +38,8 @@ export interface Publication {
   authorRole: AuthorRole;
   projectLead?: boolean;
   year: number;
+  /** Year the work was done, when it differs from the publication year. */
+  workedOn?: number;
   venue: string;
   status: PublicationStatus;
   /** Shown in place of the generic status when the proceedings are not out yet. */

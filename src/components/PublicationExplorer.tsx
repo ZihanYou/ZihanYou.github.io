@@ -3,6 +3,7 @@
 import { AuthorList } from "@/components/AuthorList";
 import { InstitutionBadges } from "@/components/InstitutionBadges";
 import { ResourceLinks } from "@/components/ResourceLinks";
+import { WorkYear } from "@/components/WorkYear";
 import { institutionsByPaper } from "@/content/institutions";
 import type { Publication, TopicId } from "@/content/types";
 import { publicationLinks, publicationStatusText, roleLabel, topicLabel } from "@/lib/format";
@@ -133,6 +134,7 @@ export function PublicationExplorer({ publications }: { publications: Publicatio
                       <h3>{publication.title}</h3>
                       <AuthorList authors={publication.authors} legend={publication.markerLegend} />
                       <p className="meta">
+                        <WorkYear year={publication.workedOn} />
                         {publication.venue} {publication.year} · {publicationStatusText(publication)}
                       </p>
                       <ul className="badges">
