@@ -1,5 +1,6 @@
 import { AwardsList } from "@/components/AwardsList";
 import { InstitutionBadges } from "@/components/InstitutionBadges";
+import { WorkYear } from "@/components/WorkYear";
 import { Reveal } from "@/components/Reveal";
 import { institutionsByPaper } from "@/content/institutions";
 import { VisionStatement } from "@/components/VisionStatement";
@@ -127,6 +128,7 @@ export default function HomePage() {
                 ) : null}
                 <div>
                   <p className="meta">
+                    <WorkYear year={paper.workedOn} />
                     {paper.venue} {paper.year}
                   </p>
                   <h3>

@@ -13,6 +13,7 @@ import {
   skills,
   socialLinks,
 } from "@/lib/content";
+import { WorkYear } from "@/components/WorkYear";
 import { publicationStatusText, roleLabel } from "@/lib/format";
 import type { Metadata } from "next";
 
@@ -90,6 +91,7 @@ export default function CvPage() {
             <h3>{publication.title}</h3>
             <AuthorList authors={publication.authors} legend={publication.markerLegend} />
             <p className="meta">
+              <WorkYear year={publication.workedOn} />
               {publication.venue} {publication.year} · {publicationStatusText(publication)} ·{" "}
               {roleLabel(publication.authorRole)}
               {publication.projectLead ? " · Project Lead" : ""}

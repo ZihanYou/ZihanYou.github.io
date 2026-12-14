@@ -747,6 +747,18 @@ button.text-button { font: inherit; cursor: pointer; }
 }
 .pub-layout { display: grid; gap: 0.9rem; }
 .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.45rem; }
+.work-year {
+  display: inline-block;
+  margin: 0 0.45rem 0.2rem 0;
+  padding: 0.02rem 0.45rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
 .timeline h3 .meta {
   font-family: var(--font-sans);
   font-weight: 500;

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { InstitutionBadges } from "@/components/InstitutionBadges";
 import { institutionsByPaper } from "@/content/institutions";
+import { WorkYear } from "@/components/WorkYear";
 import { ProjectSketch } from "./ResearchMotion";
 import { ResourceLinks } from "./ResourceLinks";
 
@@ -89,7 +90,10 @@ function ProjectCard({
             </li>
           ))}
         </ul>
-        <p className="meta">{project.statusLabel}</p>
+        <p className="meta">
+          <WorkYear year={publication?.workedOn} />
+          {project.statusLabel}
+        </p>
         <p className="project-lead">{lead}</p>
         <div className="project-detail" inert={!open} aria-hidden={open ? undefined : true}>
           <div className="project-detail-inner">
