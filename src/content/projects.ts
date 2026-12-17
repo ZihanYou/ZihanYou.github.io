@@ -8,7 +8,7 @@ export const projects: ResearchProject[] = [
     title:
       "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
     roleBadges: ["First Author", "Project Lead"],
-    statusLabel: "Released benchmark · arXiv preprint",
+    statusLabel: "Accepted to ICLR 2027",
     paragraphs: [
       "The scene stays fixed and only the instruction changes. Across six principal CARLA systems, 93.2% of successful runs on one instruction have no successful run on the other feasible instruction.",
       "A paired counterfactual unit is the comparison: two feasible requests, one initial state, independent model memory. The reported comparison is 64 units and 384 core rollouts per system.",
