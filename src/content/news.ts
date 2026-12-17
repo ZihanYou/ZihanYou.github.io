@@ -3,6 +3,14 @@ import type { NewsItem } from "./types";
 
 export const news: NewsItem[] = [
   {
+    id: "language2drive-iclr",
+    date: "Dec. 16, 2026",
+    sort: "2026-12-16",
+    mark: "🎉",
+    text: "Language2Drive was accepted to ICLR 2027. I am the first author and project lead.",
+    visibility: "public",
+  },
+  {
     id: "mobilewam-aaai",
     date: "Nov. 30, 2026",
     sort: "2026-11-30",
